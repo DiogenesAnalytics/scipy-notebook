@@ -9,6 +9,7 @@ dependencies:
   - scipy
   - pandas
   - matplotlib-base
+  - graphviz
   - scikit-learn
   - scikit-image
   - statsmodels
