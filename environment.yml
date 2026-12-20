@@ -5,6 +5,8 @@ channels:
 dependencies:
   - python=3.11
   - numpy>=2,<3
+  - sqlite
+  - libsqlite
   - poetry
   - scipy
   - pandas
