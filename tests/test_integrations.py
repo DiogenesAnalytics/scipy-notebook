@@ -52,3 +52,18 @@ def test_geopandas_geometry() -> None:
     area: float = float(frame.geometry.area.iloc[0])
 
     assert area == 1.0
+
+
+def test_sqlite_in_memory() -> None:
+    """
+    Verify Python's SQLite module can execute an in-memory query.
+
+    Raises:
+        AssertionError: If SQLite cannot execute the query.
+    """
+    import sqlite3
+
+    with sqlite3.connect(":memory:") as connection:
+        result = connection.execute("SELECT 1").fetchone()
+
+    assert result == (1,)
