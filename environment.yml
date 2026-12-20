@@ -10,6 +10,7 @@ dependencies:
   - pandas
   - matplotlib-base
   - graphviz
+  - python-graphviz
   - scikit-learn
   - scikit-image
   - statsmodels
